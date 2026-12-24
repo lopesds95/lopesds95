@@ -1,16 +1,49 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Luana Lopes — Data Intelligence. Dados. Estratégia. Resultados." width="960">
+</p>
 
-<!--
-**lopesds95/lopesds95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou Luana Lopes! 👋
 
-Here are some ideas to get you started:
+**Consultora em Inteligência Comercial e Dados**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Transformo dados brutos em informações estratégicas, desenvolvendo soluções que conectam tecnologia, processos e resultados comerciais.
+
+Meu foco é simplificar a rotina das equipes, automatizar processos e transformar indicadores em decisões mais claras e acionáveis.
+
+## Áreas de atuação
+
+| Dados e tecnologia | Estratégia comercial |
+| :--- | :--- |
+| Business Intelligence e dashboards | Indicadores de desempenho e metas |
+| Modelagem, tratamento e análise de dados | Inteligência comercial e funil de vendas |
+| Automação e integração de sistemas | Otimização de processos e prospecção |
+
+## Tecnologias e ferramentas
+
+- **Business Intelligence:** Power BI, DAX e Excel.
+- **Dados e backend:** SQL, PostgreSQL e Supabase.
+- **Automação e integração:** Google Sheets, Apps Script, n8n e APIs.
+- **Desenvolvimento e versionamento:** GitHub (em aprendizado contínuo).
+
+## Portfólio de projetos
+
+Estou organizando meu portfólio público com projetos demonstrativos, documentação e exemplos práticos nas seguintes áreas:
+
+| Área | O que pretendo compartilhar |
+| :--- | :--- |
+| Dashboards e indicadores | Visualizações interativas e análises de desempenho comercial |
+| Automação comercial | Fluxos de prospecção, tratamento de dados e integração de ferramentas |
+| SQL e modelagem de dados | Consultas, indicadores e exemplos de organização de bases |
+
+Os projetos serão publicados gradualmente, utilizando dados fictícios ou anonimizados e respeitando a confidencialidade das informações corporativas.
+
+## Conecte-se comigo
+
+- [Meu GitHub](https://github.com/lopesds95)
+
+---
+
+<p align="center">
+  <img src="assets/pixel-mark.svg" alt="Monograma LL em pixel art" width="44"><br>
+  <strong>Transformando dados em decisões. Decisões em resultados.</strong>
+</p>
