@@ -39,7 +39,9 @@ Os projetos serão publicados gradualmente, utilizando dados fictícios ou anoni
 
 ## Conecte-se comigo
 
-- [Meu GitHub](https://github.com/lopesds95)
+- [Portfólio profissional](https://luanalopesanalytics.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/luana-lopes-data-intelligence/)
+- [Instagram profissional](https://www.instagram.com/luanalopes.dataintelligence/)
 
 ---
 
